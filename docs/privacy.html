@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UniboxJ — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.08);
+      --accent: #007aff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #0a84ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 36px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.4px; }
+    h2 { margin: 28px 0 8px; font-size: 18px; }
+    p, li { color: var(--text); font-size: 15px; }
+    .meta { margin: 0 0 24px; color: var(--muted); font-size: 13px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — UniboxJ</h1>
+    <p class="meta">Last updated: December 2026 · Extension version 2.0.0</p>
+
+    <p>
+      <strong>UniboxJ</strong> is an unofficial, open-source browser extension that displays unread email counts
+      and message previews for Mail.ru, Yandex Mail, and Gmail directly in your browser toolbar.
+    </p>
+
+    <h2>1. Data Collection and Transmission</h2>
+    <p>
+      UniboxJ does <strong>not</strong> collect, sell, or transmit any personal data, credentials, or email content
+      to the developer or any third-party servers. The extension communicates exclusively with the official endpoints
+      of the email providers you enable (<code>mail.ru</code>, <code>yandex.ru</code> / <code>yandex.com</code>,
+      and <code>mail.google.com</code>) using your existing browser session cookies.
+    </p>
+
+    <h2>2. Local Storage</h2>
+    <p>All extension data stays strictly on your device inside browser storage:</p>
+    <ul>
+      <li><code>chrome.storage.local</code> — user preferences (polling interval, theme, enabled providers, notification settings, account order), temporary Mail.ru API tokens, cached Yandex account identifier, and recent message IDs used solely to avoid duplicate notifications.</li>
+      <li><code>chrome.storage.session</code> — temporary unread counts and message previews kept in memory for the current browser session.</li>
+    </ul>
+
+    <h2>3. Permissions Explained</h2>
+    <ul>
+      <li><code>alarms</code> &amp; <code>idle</code> — schedule background mail checks and pause polling while the computer is locked.</li>
+      <li><code>storage</code> — save preferences and notification state locally.</li>
+      <li><code>notifications</code> &amp; <code>offscreen</code> — display system notifications and play built-in alert sounds.</li>
+      <li><code>declarativeNetRequest</code> — set <code>Referer</code> and <code>Origin</code> headers strictly for background requests initiated by the extension itself (<code>initiatorDomains: [extensionId]</code>); regular user tabs are never modified.</li>
+      <li>Host permissions — restricted to HTTPS endpoints of Mail.ru, Yandex Mail, and Gmail required to fetch unread counts and message previews.</li>
+    </ul>
+
+    <h2>4. Third-Party Affiliation</h2>
+    <p>
+      UniboxJ is an independent project and is not affiliated with, endorsed by, or sponsored by
+      Mail.ru (VK), Yandex, or Google.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      Questions or privacy inquiries can be submitted via
+      <a href="https://github.com/janzimi/uniboxj/issues">GitHub Issues</a>.
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "UniboxJ",
+  "description": "Счётчик непрочитанных писем Mail.ru, Яндекс Почты и Gmail: бейдж, предпросмотр, звук и системные уведомления.",
+  "version": "2.0.0",
+  "permissions": [
+    "alarms",
+    "storage",
+    "offscreen",
+    "notifications",
+    "idle",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://portal.mail.ru/*",
+    "https://auth.mail.ru/*",
+    "https://e.mail.ru/*",
+    "https://mailru-checker-api.e.mail.ru/*",
+    "https://mail.yandex.ru/*",
+    "https://mail.yandex.com/*",
+    "https://mail.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.yandex.ru/*",
+        "https://mail.yandex.com/*"
+      ],
+      "js": ["js/content-yandex.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "js/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "UniboxJ — сборщик сообщений",
+    "default_icon": {
+      "16": "img/16.png",
+      "48": "img/48.png",
+      "128": "img/128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "img/16.png",
+    "48": "img/48.png",
+    "128": "img/128.png"
+  }
+}
