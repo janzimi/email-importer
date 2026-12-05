@@ -6,6 +6,14 @@ Unofficial Chromium/Opera browser extension that aggregates unread email counter
 
 > **Note:** The extension UI is currently in Russian.
 
+## Screenshots
+
+| Popup (Light Theme) | Popup (Dark Theme) |
+| :---: | :---: |
+| ![Popup light theme](docs/screenshots/popup-light.png) | ![Popup dark theme](docs/screenshots/popup-dark.png) |
+
+![Options page](docs/screenshots/options.png)
+
 ## Features
 
 - **Unified toolbar badge** showing total unread count across enabled providers.
@@ -38,7 +46,7 @@ The clean archive is created at `dist/uniboxj-2.0.0.zip`.
 
 UniboxJ uses your existing logged-in browser sessions (cookies) — **no passwords, no OAuth, and no external servers**. All settings and temporary state stay strictly on your device.
 
-See the [Privacy Policy](docs/privacy.html) for details.
+See the [Privacy Policy](https://janzimi.github.io/uniboxj/privacy.html) for details.
 
 > UniboxJ is an independent open-source project and is not affiliated with VK (Mail.ru), Yandex, or Google.
 
